@@ -1,0 +1,981 @@
+comment_id,assistant,text,sentiment,topic,date,confidence,source
+1,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-11-21,0.64,x
+2,Gemini,"Read the data policy of Gemini, standard stuff.",Neutral,Privacy & safety,2026-11-17,0.75,x
+3,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-08-15,0.83,reddit
+4,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-09-19,0.7,reddit
+5,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-10-10,0.86,youtube
+6,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-11-07,0.85,reddit
+7,Claude,Fact-checked Claude and it was right every time.,Positive,Accuracy & hallucinations,2026-08-16,0.87,youtube
+8,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-08-17,0.96,x
+9,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-08-15,0.83,x
+10,Gemini,Gemini is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-08-07,0.98,youtube
+11,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-11-25,0.83,x
+12,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-08-12,0.85,reddit
+13,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-10-29,0.76,x
+14,Gemini,Gemini confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-10-02,0.68,x
+15,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-10-21,0.99,youtube
+16,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-08-30,0.77,x
+17,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-10-07,0.75,youtube
+18,ChatGPT,ChatGPT writing sounds generic and repetitive.,Negative,Creative writing,2026-10-01,0.7,x
+19,Claude,Claude loses the thread in long conversations.,Negative,Context & memory,2026-08-29,0.86,youtube
+20,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-08-29,0.97,reddit
+21,Claude,Claude sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-08-08,0.85,youtube
+22,Gemini,Gemini writes stories with a real voice.,Positive,Creative writing,2026-11-20,0.64,x
+23,ChatGPT,Wondering what ChatGPT does with my chats.,Neutral,Privacy & safety,2026-11-21,0.92,youtube
+24,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-10-06,0.82,reddit
+25,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-10-13,0.65,x
+26,Claude,Claude forgets what I said ten messages ago.,Negative,Context & memory,2026-09-27,0.89,reddit
+27,Claude,I use Claude to brainstorm titles.,Neutral,Creative writing,2026-10-29,0.8,youtube
+28,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-10-02,0.83,x
+29,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-10-28,0.84,x
+30,Gemini,Not sure how much context Gemini keeps.,Neutral,Context & memory,2026-11-08,0.99,reddit
+31,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-17,0.91,reddit
+32,Gemini,Gemini subscription is too expensive for what you get.,Negative,Pricing & access,2026-11-17,0.77,reddit
+33,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-19,0.86,youtube
+34,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-10-06,0.73,reddit
+35,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-11-02,0.75,x
+36,ChatGPT,"Rarely get blocked by ChatGPT, it's flexible.",Positive,Limitations & restrictions,2026-10-20,0.81,x
+37,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-10-13,0.7,x
+38,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-10-20,0.88,reddit
+39,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-17,0.88,reddit
+40,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-12,0.77,youtube
+41,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-08-17,0.76,reddit
+42,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-11-04,0.81,x
+43,ChatGPT,"ChatGPT speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-11-26,0.94,reddit
+44,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-08-15,0.88,youtube
+45,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-10-02,0.77,x
+46,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-10-04,0.89,reddit
+47,Gemini,Gemini privacy settings are confusing and hidden.,Negative,Privacy & safety,2026-08-06,0.75,x
+48,Claude,Love how Claude adapts to my writing style.,Positive,Creative writing,2026-09-12,0.87,reddit
+49,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-03,0.89,youtube
+50,Gemini,Gemini confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-10-18,0.77,reddit
+51,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-10-28,0.71,x
+52,ChatGPT,ChatGPT costs about the same as the other assistants.,Neutral,Pricing & access,2026-09-30,0.88,x
+53,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-08-23,0.53,reddit
+54,ChatGPT,ChatGPT has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-19,0.92,youtube
+55,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-27,0.83,x
+56,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-11-17,0.78,youtube
+57,Gemini,Gemini Pro is worth every dollar.,Positive,Pricing & access,2026-10-07,0.9,reddit
+58,Gemini,Fact-checked Gemini and it was right every time.,Positive,Accuracy & hallucinations,2026-08-29,0.86,reddit
+59,Claude,Claude costs about the same as the other assistants.,Neutral,Pricing & access,2026-11-18,0.88,x
+60,ChatGPT,ChatGPT has been painfully slow all week.,Negative,Performance & speed,2026-09-23,0.83,x
+61,Claude,You still need to double-check what Claude says.,Neutral,Accuracy & hallucinations,2026-11-28,0.74,youtube
+62,ChatGPT,ChatGPT writing sounds generic and repetitive.,Negative,Creative writing,2026-11-01,0.91,x
+63,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-11-28,0.75,reddit
+64,Gemini,Uneasy about how Gemini handles my data.,Negative,Privacy & safety,2026-11-25,0.74,reddit
+65,ChatGPT,ChatGPT forgets what I said ten messages ago.,Negative,Context & memory,2026-11-12,0.79,x
+66,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-08-19,0.72,youtube
+67,ChatGPT,ChatGPT has message limits on the free plan.,Neutral,Limitations & restrictions,2026-10-10,0.85,reddit
+68,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-10-16,0.87,youtube
+69,Claude,"Read the data policy of Claude, standard stuff.",Neutral,Privacy & safety,2026-09-12,0.9,youtube
+70,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-10-12,0.76,reddit
+71,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-11-10,0.75,x
+72,Gemini,Gemini saves me hours every week at work.,Positive,Usefulness,2026-11-27,0.69,reddit
+73,Claude,Claude saves me hours every week at work.,Positive,Usefulness,2026-10-21,0.83,reddit
+74,Claude,"Claude speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-11-27,0.86,x
+75,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-09-16,0.64,reddit
+76,Gemini,The free tier of Gemini is generous.,Positive,Pricing & access,2026-11-23,0.73,reddit
+77,Gemini,Gemini subscription is too expensive for what you get.,Negative,Pricing & access,2026-09-10,0.96,x
+78,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-10-28,0.67,reddit
+79,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-10-16,0.6,x
+80,ChatGPT,ChatGPT has been painfully slow all week.,Negative,Performance & speed,2026-10-02,0.77,x
+81,Claude,Not sure how much context Claude keeps.,Neutral,Context & memory,2026-10-23,0.99,x
+82,Claude,Thinking about switching plans on Claude.,Neutral,Pricing & access,2026-11-02,0.86,x
+83,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-10,0.63,youtube
+84,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-10-18,0.65,youtube
+85,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-09-07,0.85,youtube
+86,Claude,Debugging with Claude went in circles for an hour.,Negative,Coding help,2026-09-15,0.95,x
+87,Gemini,Honestly Gemini is the most useful tool I pay for.,Positive,Usefulness,2026-09-09,0.96,reddit
+88,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-09-16,0.66,reddit
+89,Gemini,I trust Gemini more with sensitive data than the others.,Positive,Privacy & safety,2026-10-29,0.9,x
+90,Claude,I trust Claude more with sensitive data than the others.,Positive,Privacy & safety,2026-09-26,0.84,x
+91,ChatGPT,Response time of ChatGPT is about what I expected.,Neutral,Performance & speed,2026-08-29,0.7,x
+92,Gemini,Gemini just wasn't useful for what I needed.,Negative,Usefulness,2026-08-14,0.86,youtube
+93,Gemini,Gemini remembers details across a very long conversation.,Positive,Context & memory,2026-11-20,0.8,reddit
+94,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-11-10,0.85,reddit
+95,Claude,Claude just wasn't useful for what I needed.,Negative,Usefulness,2026-09-19,0.82,reddit
+96,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-04,0.79,reddit
+97,Claude,I use Claude to brainstorm titles.,Neutral,Creative writing,2026-08-29,0.78,youtube
+98,Gemini,"Gemini is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-09-07,0.87,reddit
+99,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-10-16,0.82,reddit
+100,ChatGPT,Too many hallucinations from ChatGPT to trust it.,Negative,Accuracy & hallucinations,2026-08-31,0.85,youtube
+101,ChatGPT,ChatGPT privacy settings are confusing and hidden.,Negative,Privacy & safety,2026-11-17,0.89,x
+102,Claude,"Read the data policy of Claude, standard stuff.",Neutral,Privacy & safety,2026-09-03,0.91,reddit
+103,Claude,"Using Claude for boilerplate code, it's okay.",Neutral,Coding help,2026-11-25,0.68,reddit
+104,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-08-12,0.72,youtube
+105,Gemini,Fact-checked Gemini and it was right every time.,Positive,Accuracy & hallucinations,2026-10-03,0.89,x
+106,Gemini,Not sure how much context Gemini keeps.,Neutral,Context & memory,2026-10-13,0.83,youtube
+107,Claude,"Claude answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-29,0.8,reddit
+108,Gemini,Gemini refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-10-31,0.92,x
+109,Gemini,Not sure how much context Gemini keeps.,Neutral,Context & memory,2026-10-26,0.7,youtube
+110,ChatGPT,ChatGPT refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-11-03,0.9,x
+111,Gemini,The free tier of Gemini is generous.,Positive,Pricing & access,2026-11-13,0.93,x
+112,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-09-12,0.76,x
+113,Gemini,Gemini sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-10-28,0.71,reddit
+114,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-11-19,0.72,x
+115,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-18,0.91,youtube
+116,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-10-18,0.87,youtube
+117,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-11-20,0.83,youtube
+118,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-09-04,0.92,reddit
+119,ChatGPT,ChatGPT writing sounds generic and repetitive.,Negative,Creative writing,2026-08-29,0.77,x
+120,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-10-12,0.75,x
+121,Gemini,Gemini sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-10-31,0.86,reddit
+122,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-10-27,0.83,reddit
+123,Claude,Claude forgets what I said ten messages ago.,Negative,Context & memory,2026-09-11,0.8,reddit
+124,Gemini,Paywalled features on Gemini are annoying.,Negative,Pricing & access,2026-10-08,0.87,reddit
+125,Claude,"Claude is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-09-21,0.63,youtube
+126,ChatGPT,ChatGPT subscription is too expensive for what you get.,Negative,Pricing & access,2026-11-14,0.85,reddit
+127,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-09-20,0.82,youtube
+128,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-09-04,0.8,reddit
+129,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-11-20,0.71,youtube
+130,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-10-04,0.9,x
+131,ChatGPT,Response time of ChatGPT is about what I expected.,Neutral,Performance & speed,2026-11-13,0.8,youtube
+132,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-10-11,0.8,x
+133,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-08-18,0.79,x
+134,ChatGPT,ChatGPT forgets what I said ten messages ago.,Negative,Context & memory,2026-11-10,0.98,youtube
+135,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-11-27,0.65,reddit
+136,ChatGPT,Not sure how much context ChatGPT keeps.,Neutral,Context & memory,2026-10-28,0.74,youtube
+137,Gemini,Gemini gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-26,0.73,reddit
+138,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-11-17,0.83,reddit
+139,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-08-04,0.69,x
+140,Claude,"Claude answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-13,0.79,x
+141,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-10-01,0.8,youtube
+142,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-08-15,0.67,reddit
+143,Claude,Claude writing sounds generic and repetitive.,Negative,Creative writing,2026-09-05,0.78,reddit
+144,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-08-28,0.89,x
+145,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-09-11,0.61,youtube
+146,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-10-29,0.99,x
+147,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-10-10,0.74,youtube
+148,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-08-12,0.81,x
+149,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-10-13,0.76,reddit
+150,ChatGPT,Hit the usage cap on ChatGPT again in the middle of work.,Negative,Limitations & restrictions,2026-11-02,0.9,reddit
+151,ChatGPT,ChatGPT loses the thread in long conversations.,Negative,Context & memory,2026-08-20,0.84,reddit
+152,Claude,"Using Claude for boilerplate code, it's okay.",Neutral,Coding help,2026-10-04,0.8,x
+153,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-10-13,0.72,reddit
+154,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-10-02,0.69,youtube
+155,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-10-12,0.83,youtube
+156,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-11-21,0.86,x
+157,ChatGPT,ChatGPT remembers details across a very long conversation.,Positive,Context & memory,2026-10-17,0.75,x
+158,Gemini,You still need to double-check what Gemini says.,Neutral,Accuracy & hallucinations,2026-11-09,0.53,reddit
+159,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-08-02,0.66,reddit
+160,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-10-30,0.82,reddit
+161,Gemini,Gemini just wasn't useful for what I needed.,Negative,Usefulness,2026-10-30,0.93,reddit
+162,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-10-28,0.84,x
+163,Gemini,Every story from Gemini ends the same way.,Negative,Creative writing,2026-09-12,0.95,x
+164,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-08-28,0.75,reddit
+165,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-11-01,0.79,youtube
+166,ChatGPT,ChatGPT subscription is too expensive for what you get.,Negative,Pricing & access,2026-10-17,0.81,youtube
+167,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-09-28,0.76,youtube
+168,Claude,I trust Claude more with sensitive data than the others.,Positive,Privacy & safety,2026-10-09,0.8,x
+169,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-11-12,0.76,youtube
+170,ChatGPT,"ChatGPT speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-10-16,0.71,x
+171,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-09-17,0.95,youtube
+172,Gemini,Uneasy about how Gemini handles my data.,Negative,Privacy & safety,2026-11-14,0.81,x
+173,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-10-24,0.74,youtube
+174,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-10-24,0.91,youtube
+175,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-09-17,0.71,reddit
+176,ChatGPT,"Rarely get blocked by ChatGPT, it's flexible.",Positive,Limitations & restrictions,2026-11-16,0.82,youtube
+177,Claude,Claude has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-17,0.78,youtube
+178,ChatGPT,The huge context window of ChatGPT is a game changer.,Positive,Context & memory,2026-10-28,0.78,reddit
+179,Gemini,Every story from Gemini ends the same way.,Negative,Creative writing,2026-11-14,0.85,reddit
+180,Claude,Claude kept generating code that doesn't compile.,Negative,Coding help,2026-09-27,0.88,x
+181,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-11-03,0.84,x
+182,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-09-12,0.78,reddit
+183,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-08-04,0.88,reddit
+184,Claude,Fact-checked Claude and it was right every time.,Positive,Accuracy & hallucinations,2026-09-08,0.67,reddit
+185,Gemini,Gemini confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-10-31,0.69,reddit
+186,Gemini,Gemini writes stories with a real voice.,Positive,Creative writing,2026-10-04,0.74,x
+187,ChatGPT,You still need to double-check what ChatGPT says.,Neutral,Accuracy & hallucinations,2026-08-13,0.74,x
+188,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-09-10,0.85,youtube
+189,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-11-05,0.99,reddit
+190,ChatGPT,The huge context window of ChatGPT is a game changer.,Positive,Context & memory,2026-11-24,0.61,youtube
+191,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-09-13,0.73,youtube
+192,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-08-11,0.82,x
+193,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-09-21,0.93,youtube
+194,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-08-31,0.88,youtube
+195,ChatGPT,ChatGPT costs about the same as the other assistants.,Neutral,Pricing & access,2026-10-26,0.82,reddit
+196,Gemini,Gemini costs about the same as the other assistants.,Neutral,Pricing & access,2026-09-01,0.79,x
+197,ChatGPT,Thinking about switching plans on ChatGPT.,Neutral,Pricing & access,2026-08-14,0.82,reddit
+198,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-10-19,0.74,youtube
+199,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-11-04,0.75,reddit
+200,Gemini,Gemini is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-30,0.84,x
+201,Gemini,Gemini costs about the same as the other assistants.,Neutral,Pricing & access,2026-09-08,0.89,reddit
+202,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-08-30,0.99,x
+203,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-10-02,0.92,x
+204,ChatGPT,ChatGPT refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-11-08,0.78,x
+205,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-08-15,0.96,x
+206,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-08-06,0.93,youtube
+207,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-10,0.92,x
+208,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-10-30,0.85,youtube
+209,Claude,I use Claude to brainstorm titles.,Neutral,Creative writing,2026-11-06,0.75,x
+210,Gemini,Not sure how much context Gemini keeps.,Neutral,Context & memory,2026-11-12,0.73,reddit
+211,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-10-09,0.85,youtube
+212,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-10-17,0.85,youtube
+213,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-09-25,0.8,youtube
+214,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-08-31,0.88,x
+215,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-09-26,0.57,youtube
+216,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-08-28,0.72,reddit
+217,ChatGPT,Response time of ChatGPT is about what I expected.,Neutral,Performance & speed,2026-08-01,0.81,reddit
+218,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-10-18,0.86,youtube
+219,Gemini,The free tier of Gemini is generous.,Positive,Pricing & access,2026-08-23,0.99,x
+220,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-11-12,0.9,reddit
+221,Gemini,Gemini subscription is too expensive for what you get.,Negative,Pricing & access,2026-08-30,0.9,reddit
+222,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-11-07,0.76,youtube
+223,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-10-26,0.69,reddit
+224,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-09-25,0.76,reddit
+225,Gemini,Gemini saves me hours every week at work.,Positive,Usefulness,2026-11-12,0.74,reddit
+226,ChatGPT,"Read the data policy of ChatGPT, standard stuff.",Neutral,Privacy & safety,2026-11-10,0.88,x
+227,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-30,0.76,reddit
+228,Gemini,Gemini saves me hours every week at work.,Positive,Usefulness,2026-09-18,0.77,youtube
+229,Gemini,Gemini is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-10-19,0.74,youtube
+230,Claude,I trust Claude more with sensitive data than the others.,Positive,Privacy & safety,2026-11-11,0.96,youtube
+231,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-08-11,0.82,x
+232,Claude,I trust Claude more with sensitive data than the others.,Positive,Privacy & safety,2026-10-28,0.93,x
+233,ChatGPT,ChatGPT has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-20,0.7,x
+234,Gemini,"Gemini is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-11-13,0.63,reddit
+235,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-08-05,0.59,youtube
+236,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-14,0.83,reddit
+237,ChatGPT,"Constant lag with ChatGPT, it times out on bigger tasks.",Negative,Performance & speed,2026-10-31,0.86,x
+238,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-10-01,0.88,youtube
+239,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-11-05,0.81,x
+240,Claude,Claude is fine for basic daily stuff.,Neutral,Usefulness,2026-08-27,0.74,youtube
+241,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-28,0.95,x
+242,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-27,0.93,youtube
+243,ChatGPT,ChatGPT privacy settings are confusing and hidden.,Negative,Privacy & safety,2026-08-09,0.85,x
+244,ChatGPT,ChatGPT subscription is too expensive for what you get.,Negative,Pricing & access,2026-10-02,0.75,reddit
+245,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-09-16,0.63,x
+246,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-10-30,0.74,youtube
+247,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-10-03,0.72,reddit
+248,Gemini,Gemini writes stories with a real voice.,Positive,Creative writing,2026-09-29,0.9,youtube
+249,ChatGPT,"ChatGPT speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-08-05,0.98,youtube
+250,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-10-07,0.81,reddit
+251,ChatGPT,ChatGPT remembers details across a very long conversation.,Positive,Context & memory,2026-08-20,0.85,x
+252,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-10-24,0.79,youtube
+253,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-11-18,0.8,x
+254,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-11-15,0.86,youtube
+255,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-29,0.96,youtube
+256,Claude,Claude loses the thread in long conversations.,Negative,Context & memory,2026-09-18,0.7,x
+257,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-08-07,0.87,x
+258,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-26,0.88,youtube
+259,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-12,0.6,x
+260,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-10,0.88,x
+261,Claude,Every story from Claude ends the same way.,Negative,Creative writing,2026-08-17,0.83,youtube
+262,Gemini,Fact-checked Gemini and it was right every time.,Positive,Accuracy & hallucinations,2026-08-25,0.98,reddit
+263,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-08-27,0.61,youtube
+264,Claude,Claude confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-10-15,0.7,x
+265,ChatGPT,I use ChatGPT to brainstorm titles.,Neutral,Creative writing,2026-11-03,0.8,youtube
+266,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-08-23,0.92,youtube
+267,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-09-30,0.79,youtube
+268,Gemini,Gemini kept generating code that doesn't compile.,Negative,Coding help,2026-08-03,0.62,youtube
+269,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-10-12,0.6,reddit
+270,Gemini,Love how Gemini adapts to my writing style.,Positive,Creative writing,2026-09-21,0.86,reddit
+271,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-09-27,0.77,reddit
+272,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-09-22,0.83,reddit
+273,Claude,Claude saves me hours every week at work.,Positive,Usefulness,2026-09-24,0.74,x
+274,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-08-05,0.6,reddit
+275,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-11-10,0.96,reddit
+276,ChatGPT,"Rarely get blocked by ChatGPT, it's flexible.",Positive,Limitations & restrictions,2026-10-27,0.89,youtube
+277,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-09-11,0.77,youtube
+278,Claude,Love how Claude adapts to my writing style.,Positive,Creative writing,2026-08-26,0.88,reddit
+279,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-09-16,0.99,x
+280,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-10-31,0.7,youtube
+281,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-10-01,0.96,youtube
+282,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-08-01,0.66,youtube
+283,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-10-23,0.78,youtube
+284,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-10-18,0.86,reddit
+285,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-08-18,0.84,youtube
+286,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-10-07,0.84,x
+287,Claude,Not sure how much context Claude keeps.,Neutral,Context & memory,2026-09-04,0.93,youtube
+288,Gemini,Uneasy about how Gemini handles my data.,Negative,Privacy & safety,2026-11-25,0.87,x
+289,ChatGPT,ChatGPT confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-09-29,0.94,x
+290,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-10-28,0.75,x
+291,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-09-03,0.88,reddit
+292,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-06,0.8,x
+293,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-11-16,0.89,reddit
+294,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-07,0.94,x
+295,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-08-25,0.9,x
+296,Claude,Claude refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-11-15,0.92,reddit
+297,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-09-07,0.88,reddit
+298,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-11-05,0.99,youtube
+299,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-08-25,0.85,x
+300,ChatGPT,ChatGPT writing sounds generic and repetitive.,Negative,Creative writing,2026-08-14,0.99,x
+301,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-10-05,0.82,x
+302,Claude,I trust Claude more with sensitive data than the others.,Positive,Privacy & safety,2026-08-17,0.87,x
+303,Gemini,The huge context window of Gemini is a game changer.,Positive,Context & memory,2026-08-11,0.8,youtube
+304,ChatGPT,"ChatGPT speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-09-12,0.99,reddit
+305,Claude,Wondering what Claude does with my chats.,Neutral,Privacy & safety,2026-08-15,0.91,x
+306,Gemini,Fact-checked Gemini and it was right every time.,Positive,Accuracy & hallucinations,2026-08-28,0.63,youtube
+307,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-08-12,0.82,x
+308,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-08-26,0.63,youtube
+309,ChatGPT,Response time of ChatGPT is about what I expected.,Neutral,Performance & speed,2026-08-19,0.62,x
+310,ChatGPT,ChatGPT is fine for basic daily stuff.,Neutral,Usefulness,2026-10-23,0.7,youtube
+311,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-11-24,0.95,x
+312,Claude,Claude writing sounds generic and repetitive.,Negative,Creative writing,2026-11-17,0.67,youtube
+313,Claude,Claude writing sounds generic and repetitive.,Negative,Creative writing,2026-11-19,0.94,youtube
+314,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-22,0.89,x
+315,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-11-05,0.72,reddit
+316,ChatGPT,Wondering what ChatGPT does with my chats.,Neutral,Privacy & safety,2026-09-29,0.59,x
+317,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-11-12,0.91,reddit
+318,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-08-20,0.78,youtube
+319,ChatGPT,I use ChatGPT to brainstorm titles.,Neutral,Creative writing,2026-11-02,0.81,x
+320,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-11-07,0.99,reddit
+321,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-08-10,0.83,youtube
+322,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-09-01,0.92,reddit
+323,Gemini,I use Gemini to brainstorm titles.,Neutral,Creative writing,2026-10-04,0.84,youtube
+324,Claude,"Claude is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-10-12,0.74,reddit
+325,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-10-04,0.9,reddit
+326,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-10-06,0.96,youtube
+327,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-08-23,0.82,reddit
+328,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-09-18,0.76,youtube
+329,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-09-02,0.79,x
+330,ChatGPT,You still need to double-check what ChatGPT says.,Neutral,Accuracy & hallucinations,2026-11-03,0.8,reddit
+331,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-10-20,0.99,x
+332,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-10-29,0.75,youtube
+333,Gemini,"Gemini is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-08-04,0.95,youtube
+334,Claude,"Claude is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-10-14,0.77,youtube
+335,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-08-02,0.87,reddit
+336,Gemini,Gemini saves me hours every week at work.,Positive,Usefulness,2026-09-14,0.93,youtube
+337,ChatGPT,ChatGPT memory works fine for short chats.,Neutral,Context & memory,2026-09-24,0.67,reddit
+338,Gemini,I trust Gemini more with sensitive data than the others.,Positive,Privacy & safety,2026-08-23,0.97,youtube
+339,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-08-03,0.8,x
+340,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-08-01,0.68,reddit
+341,Claude,"Using Claude for boilerplate code, it's okay.",Neutral,Coding help,2026-11-14,0.95,x
+342,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-08-24,0.78,reddit
+343,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-29,0.79,youtube
+344,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-10-02,0.78,reddit
+345,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-11-22,0.82,x
+346,Claude,Not sure how much context Claude keeps.,Neutral,Context & memory,2026-11-23,0.92,x
+347,Gemini,"Gemini speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-10-20,0.92,reddit
+348,ChatGPT,Thinking about switching plans on ChatGPT.,Neutral,Pricing & access,2026-11-26,0.95,x
+349,Gemini,Gemini remembers details across a very long conversation.,Positive,Context & memory,2026-09-18,0.88,youtube
+350,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-09-17,0.91,x
+351,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-11-19,0.86,reddit
+352,ChatGPT,"Constant lag with ChatGPT, it times out on bigger tasks.",Negative,Performance & speed,2026-11-10,0.86,youtube
+353,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-17,0.86,reddit
+354,ChatGPT,ChatGPT is fine for basic daily stuff.,Neutral,Usefulness,2026-11-06,0.73,x
+355,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-11-15,0.93,x
+356,ChatGPT,ChatGPT memory works fine for short chats.,Neutral,Context & memory,2026-09-07,0.84,youtube
+357,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-08-06,0.77,x
+358,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-08-03,0.99,x
+359,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-08-30,0.75,reddit
+360,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-08-17,0.64,reddit
+361,Claude,Love how Claude adapts to my writing style.,Positive,Creative writing,2026-11-11,0.99,reddit
+362,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-10-13,0.69,reddit
+363,ChatGPT,Hit the usage cap on ChatGPT again in the middle of work.,Negative,Limitations & restrictions,2026-09-01,0.9,x
+364,Claude,Claude has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-14,0.75,reddit
+365,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-08-10,0.89,reddit
+366,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-08-26,0.85,youtube
+367,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-08-11,0.86,reddit
+368,Claude,Claude sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-08-19,0.75,reddit
+369,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-11-13,0.86,reddit
+370,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-11-21,0.64,x
+371,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-11-10,0.94,youtube
+372,Gemini,Gemini writing sounds generic and repetitive.,Negative,Creative writing,2026-08-02,0.8,youtube
+373,Claude,I use Claude for emails and the occasional summary.,Neutral,Usefulness,2026-08-22,0.79,youtube
+374,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-11-04,0.84,youtube
+375,Gemini,"Gemini speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-09-26,0.9,youtube
+376,ChatGPT,I use ChatGPT to brainstorm titles.,Neutral,Creative writing,2026-10-06,0.89,x
+377,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-09-24,0.9,x
+378,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-09-07,0.8,x
+379,Claude,Debugging with Claude went in circles for an hour.,Negative,Coding help,2026-11-17,0.9,youtube
+380,Gemini,You still need to double-check what Gemini says.,Neutral,Accuracy & hallucinations,2026-11-04,0.62,x
+381,Claude,Claude saves me hours every week at work.,Positive,Usefulness,2026-11-15,0.9,youtube
+382,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-06,0.87,x
+383,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-08-21,0.96,reddit
+384,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-02,0.81,reddit
+385,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-11-11,0.82,reddit
+386,Gemini,Gemini sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-08-04,0.66,youtube
+387,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-08-19,0.81,reddit
+388,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-09-10,0.83,youtube
+389,Gemini,Gemini writing sounds generic and repetitive.,Negative,Creative writing,2026-08-25,0.88,youtube
+390,ChatGPT,ChatGPT memory works fine for short chats.,Neutral,Context & memory,2026-11-27,0.87,x
+391,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-03,0.88,reddit
+392,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-10-16,0.78,reddit
+393,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-11-21,0.76,youtube
+394,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-09-27,0.76,youtube
+395,Claude,"Claude speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-09-08,0.91,reddit
+396,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-26,0.71,reddit
+397,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-11-04,0.88,x
+398,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-31,0.91,youtube
+399,ChatGPT,Wondering what ChatGPT does with my chats.,Neutral,Privacy & safety,2026-10-17,0.63,youtube
+400,Gemini,Uneasy about how Gemini handles my data.,Negative,Privacy & safety,2026-10-16,0.88,youtube
+401,Gemini,Honestly Gemini is the most useful tool I pay for.,Positive,Usefulness,2026-08-10,0.98,reddit
+402,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-20,0.99,x
+403,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-08-08,0.86,reddit
+404,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-11-05,0.78,youtube
+405,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-29,0.91,youtube
+406,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-09-20,0.71,x
+407,Claude,Hit the usage cap on Claude again in the middle of work.,Negative,Limitations & restrictions,2026-09-26,0.76,x
+408,Claude,I use Claude to brainstorm titles.,Neutral,Creative writing,2026-11-07,0.94,youtube
+409,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-08-17,0.81,reddit
+410,Gemini,Debugging with Gemini went in circles for an hour.,Negative,Coding help,2026-11-14,0.9,reddit
+411,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-11-18,0.93,x
+412,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-11-25,0.81,reddit
+413,Gemini,Gemini has been painfully slow all week.,Negative,Performance & speed,2026-11-20,0.88,x
+414,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-11-22,0.99,x
+415,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-08-25,0.72,youtube
+416,ChatGPT,You still need to double-check what ChatGPT says.,Neutral,Accuracy & hallucinations,2026-09-22,0.72,x
+417,Gemini,You still need to double-check what Gemini says.,Neutral,Accuracy & hallucinations,2026-08-19,0.98,youtube
+418,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-08-31,0.77,reddit
+419,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-10-15,0.86,reddit
+420,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-09-12,0.76,youtube
+421,Gemini,Hit the usage cap on Gemini again in the middle of work.,Negative,Limitations & restrictions,2026-08-28,0.89,reddit
+422,Gemini,Gemini sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-09-27,0.99,reddit
+423,Claude,Not sure how much context Claude keeps.,Neutral,Context & memory,2026-08-22,0.74,youtube
+424,Gemini,Gemini refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-08-11,0.92,youtube
+425,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-11-24,0.99,youtube
+426,Gemini,Uneasy about how Gemini handles my data.,Negative,Privacy & safety,2026-09-14,0.89,youtube
+427,Claude,Claude kept generating code that doesn't compile.,Negative,Coding help,2026-09-02,0.85,reddit
+428,Gemini,Gemini gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-10-28,0.7,youtube
+429,ChatGPT,ChatGPT privacy settings are confusing and hidden.,Negative,Privacy & safety,2026-11-10,0.95,x
+430,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-23,0.87,x
+431,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-08-05,0.78,youtube
+432,Gemini,Gemini subscription is too expensive for what you get.,Negative,Pricing & access,2026-09-29,0.77,x
+433,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-09-20,0.77,x
+434,Gemini,The huge context window of Gemini is a game changer.,Positive,Context & memory,2026-09-01,0.74,reddit
+435,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-09-06,0.67,youtube
+436,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-08-29,0.99,youtube
+437,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-31,0.79,reddit
+438,Gemini,Gemini just wasn't useful for what I needed.,Negative,Usefulness,2026-09-21,0.9,youtube
+439,Gemini,I use Gemini to brainstorm titles.,Neutral,Creative writing,2026-09-16,0.69,x
+440,ChatGPT,"Rarely get blocked by ChatGPT, it's flexible.",Positive,Limitations & restrictions,2026-10-21,0.95,x
+441,Gemini,Gemini saves me hours every week at work.,Positive,Usefulness,2026-11-21,0.68,x
+442,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-09-08,0.85,x
+443,ChatGPT,"Constant lag with ChatGPT, it times out on bigger tasks.",Negative,Performance & speed,2026-11-12,0.75,reddit
+444,Claude,Paywalled features on Claude are annoying.,Negative,Pricing & access,2026-11-21,0.78,youtube
+445,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-09-28,0.63,reddit
+446,Gemini,Gemini refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-10-23,0.84,x
+447,Gemini,Love how Gemini adapts to my writing style.,Positive,Creative writing,2026-09-19,0.79,reddit
+448,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-11-26,0.86,x
+449,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-10-30,0.91,x
+450,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-08-02,0.61,youtube
+451,Gemini,Gemini is fine for basic daily stuff.,Neutral,Usefulness,2026-09-11,0.87,reddit
+452,Claude,Claude saves me hours every week at work.,Positive,Usefulness,2026-10-13,0.98,reddit
+453,ChatGPT,"Read the data policy of ChatGPT, standard stuff.",Neutral,Privacy & safety,2026-09-23,0.88,youtube
+454,ChatGPT,ChatGPT refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-10-12,0.77,reddit
+455,Gemini,Gemini loses the thread in long conversations.,Negative,Context & memory,2026-08-21,0.83,youtube
+456,ChatGPT,Uneasy about how ChatGPT handles my data.,Negative,Privacy & safety,2026-08-11,0.84,x
+457,ChatGPT,"Read the data policy of ChatGPT, standard stuff.",Neutral,Privacy & safety,2026-08-31,0.77,x
+458,Claude,Claude writing sounds generic and repetitive.,Negative,Creative writing,2026-11-25,0.79,x
+459,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-11-15,0.71,x
+460,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-04,0.79,reddit
+461,Gemini,I tried Gemini for work and it wasn't worth the effort.,Negative,Usefulness,2026-08-16,0.99,x
+462,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-08-08,0.9,x
+463,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-10-07,0.8,x
+464,Gemini,Wondering what Gemini does with my chats.,Neutral,Privacy & safety,2026-08-21,0.88,x
+465,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-30,0.87,x
+466,ChatGPT,I use ChatGPT to brainstorm titles.,Neutral,Creative writing,2026-11-03,0.85,youtube
+467,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-11-21,0.78,x
+468,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-08-19,0.91,youtube
+469,Gemini,Debugging with Gemini went in circles for an hour.,Negative,Coding help,2026-08-22,0.83,reddit
+470,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-11-20,0.69,x
+471,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-10-20,0.96,youtube
+472,Gemini,Gemini confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-09-15,0.79,reddit
+473,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-10-06,0.72,x
+474,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-09-09,0.92,x
+475,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-18,0.9,x
+476,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-08-18,0.83,x
+477,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-09-24,0.87,reddit
+478,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-11-26,0.78,reddit
+479,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-09-04,0.71,reddit
+480,Gemini,Debugging with Gemini went in circles for an hour.,Negative,Coding help,2026-11-03,0.99,x
+481,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-10-04,0.99,x
+482,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-08-23,0.73,youtube
+483,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-08-12,0.75,reddit
+484,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-11-22,0.86,youtube
+485,Gemini,I trust Gemini more with sensitive data than the others.,Positive,Privacy & safety,2026-10-13,0.74,reddit
+486,ChatGPT,ChatGPT has been painfully slow all week.,Negative,Performance & speed,2026-09-27,0.85,reddit
+487,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-11-06,0.71,x
+488,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-11-19,0.99,reddit
+489,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-11-03,0.96,reddit
+490,ChatGPT,ChatGPT has been painfully slow all week.,Negative,Performance & speed,2026-08-02,0.8,x
+491,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-08-29,0.92,youtube
+492,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-08-20,0.85,youtube
+493,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-08-07,0.78,reddit
+494,Claude,Claude sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-09-11,0.86,reddit
+495,Claude,Claude refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-08-09,0.87,youtube
+496,ChatGPT,ChatGPT loses the thread in long conversations.,Negative,Context & memory,2026-10-31,0.87,reddit
+497,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-09-26,0.83,x
+498,Claude,Too many hallucinations from Claude to trust it.,Negative,Accuracy & hallucinations,2026-11-17,0.94,youtube
+499,ChatGPT,ChatGPT memory works fine for short chats.,Neutral,Context & memory,2026-10-02,0.68,youtube
+500,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-08-06,0.85,x
+501,Gemini,Uneasy about how Gemini handles my data.,Negative,Privacy & safety,2026-10-09,0.82,x
+502,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-20,0.92,reddit
+503,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-11-26,0.86,youtube
+504,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-11-17,0.87,youtube
+505,Claude,Not sure how much context Claude keeps.,Neutral,Context & memory,2026-08-22,0.85,youtube
+506,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-09-15,0.66,youtube
+507,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-08-20,0.77,reddit
+508,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-10-02,0.88,x
+509,Claude,Love how Claude adapts to my writing style.,Positive,Creative writing,2026-08-02,0.83,reddit
+510,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-10-29,0.8,x
+511,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-10-31,0.8,reddit
+512,Gemini,Gemini found the bug in my Python script in one go.,Positive,Coding help,2026-08-21,0.8,x
+513,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-08-08,0.72,youtube
+514,ChatGPT,ChatGPT refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-11-09,0.8,youtube
+515,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-11-10,0.84,youtube
+516,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-10-30,0.75,reddit
+517,Gemini,Gemini just wasn't useful for what I needed.,Negative,Usefulness,2026-10-18,0.95,youtube
+518,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-10-21,0.76,x
+519,Gemini,Gemini refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-10-02,0.87,x
+520,Gemini,Gemini writing sounds generic and repetitive.,Negative,Creative writing,2026-09-26,0.8,reddit
+521,Claude,Claude costs about the same as the other assistants.,Neutral,Pricing & access,2026-10-14,0.91,x
+522,Gemini,Gemini writes stories with a real voice.,Positive,Creative writing,2026-09-05,0.94,reddit
+523,Claude,Claude memory works fine for short chats.,Neutral,Context & memory,2026-08-31,0.86,x
+524,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-10-30,0.81,youtube
+525,Claude,The free tier of Claude is generous.,Positive,Pricing & access,2026-11-14,0.93,x
+526,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-11-09,0.76,x
+527,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-11-11,0.79,x
+528,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-19,0.99,youtube
+529,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-26,0.82,x
+530,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-10-11,0.83,x
+531,ChatGPT,ChatGPT remembers details across a very long conversation.,Positive,Context & memory,2026-10-07,0.87,reddit
+532,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-10-22,0.76,reddit
+533,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-08-04,0.76,youtube
+534,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-11-11,0.75,youtube
+535,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-08-16,0.86,reddit
+536,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-08-15,0.99,x
+537,Claude,"Claude answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-25,0.74,youtube
+538,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-08-07,0.96,reddit
+539,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-09-17,0.72,youtube
+540,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-11-11,0.78,x
+541,Claude,Claude sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-09-08,0.68,reddit
+542,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-09-16,0.99,reddit
+543,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-10-20,0.81,youtube
+544,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-09-07,0.88,reddit
+545,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-08-04,0.79,youtube
+546,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-15,0.99,x
+547,Gemini,Debugging with Gemini went in circles for an hour.,Negative,Coding help,2026-11-19,0.61,x
+548,Gemini,"Gemini speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-10-22,0.8,youtube
+549,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-21,0.97,x
+550,Claude,Claude loses the thread in long conversations.,Negative,Context & memory,2026-09-20,0.79,reddit
+551,Gemini,Gemini forgets what I said ten messages ago.,Negative,Context & memory,2026-08-10,0.79,reddit
+552,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-10-11,0.82,youtube
+553,Gemini,"Gemini is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-10-10,0.93,reddit
+554,Claude,"Claude is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-09-06,0.92,reddit
+555,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-10-01,0.83,youtube
+556,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-09-23,0.67,reddit
+557,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-09-29,0.77,youtube
+558,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-11-13,0.77,reddit
+559,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-08-25,0.92,youtube
+560,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-11-06,0.74,x
+561,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-11-17,0.84,reddit
+562,Gemini,The free tier of Gemini is generous.,Positive,Pricing & access,2026-10-13,0.85,reddit
+563,Claude,Response time of Claude is about what I expected.,Neutral,Performance & speed,2026-10-15,0.8,x
+564,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-09-04,0.94,reddit
+565,Claude,"Claude is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-09-09,0.67,reddit
+566,Gemini,Gemini costs about the same as the other assistants.,Neutral,Pricing & access,2026-08-19,0.73,x
+567,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-11-11,0.89,youtube
+568,Gemini,Honestly Gemini is the most useful tool I pay for.,Positive,Usefulness,2026-08-28,0.72,youtube
+569,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-22,0.99,x
+570,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-08-17,0.88,reddit
+571,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-11-10,0.91,x
+572,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-25,0.99,x
+573,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-09-12,0.78,x
+574,Claude,I use Claude for emails and the occasional summary.,Neutral,Usefulness,2026-08-11,0.72,reddit
+575,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-09-17,0.8,youtube
+576,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-11-05,0.71,x
+577,ChatGPT,Thinking about switching plans on ChatGPT.,Neutral,Pricing & access,2026-11-09,0.87,reddit
+578,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-09-27,0.68,youtube
+579,Gemini,Hit the usage cap on Gemini again in the middle of work.,Negative,Limitations & restrictions,2026-08-19,0.85,reddit
+580,Claude,I use Claude for emails and the occasional summary.,Neutral,Usefulness,2026-09-05,0.78,reddit
+581,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-09-03,0.76,reddit
+582,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-09-04,0.79,x
+583,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-08-21,0.78,reddit
+584,ChatGPT,You still need to double-check what ChatGPT says.,Neutral,Accuracy & hallucinations,2026-08-19,0.87,reddit
+585,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-11-03,0.69,x
+586,Gemini,Gemini Pro is worth every dollar.,Positive,Pricing & access,2026-10-20,0.82,youtube
+587,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-09-10,0.99,youtube
+588,Gemini,I trust Gemini more with sensitive data than the others.,Positive,Privacy & safety,2026-08-25,0.85,youtube
+589,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-11-26,0.97,youtube
+590,Claude,Claude loses the thread in long conversations.,Negative,Context & memory,2026-10-07,0.79,x
+591,Gemini,Gemini writing sounds generic and repetitive.,Negative,Creative writing,2026-08-19,0.81,reddit
+592,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-08-19,0.62,reddit
+593,ChatGPT,"Read the data policy of ChatGPT, standard stuff.",Neutral,Privacy & safety,2026-11-09,0.85,x
+594,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-11-03,0.85,youtube
+595,Gemini,Gemini is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-10-28,0.89,reddit
+596,Claude,Claude refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-10-14,0.8,youtube
+597,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-10-25,0.75,reddit
+598,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-10-07,0.97,youtube
+599,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-11-07,0.75,x
+600,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-09-29,0.88,reddit
+601,ChatGPT,Response time of ChatGPT is about what I expected.,Neutral,Performance & speed,2026-09-14,0.74,youtube
+602,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-11-03,0.82,youtube
+603,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-10-27,0.81,x
+604,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-09-03,0.75,reddit
+605,Gemini,Gemini confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-08-17,0.64,reddit
+606,Gemini,The free tier of Gemini is generous.,Positive,Pricing & access,2026-08-29,0.92,reddit
+607,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-27,0.75,reddit
+608,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-11-07,0.87,reddit
+609,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-08-03,0.81,x
+610,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-09-10,0.88,reddit
+611,Claude,Fact-checked Claude and it was right every time.,Positive,Accuracy & hallucinations,2026-11-20,0.78,reddit
+612,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-01,0.63,x
+613,Claude,Claude privacy controls are clear and easy.,Positive,Privacy & safety,2026-09-28,0.74,x
+614,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-08-01,0.8,reddit
+615,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-11-25,0.88,youtube
+616,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-08-27,0.75,x
+617,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-11-10,0.84,youtube
+618,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-10-28,0.97,youtube
+619,Gemini,Wondering what Gemini does with my chats.,Neutral,Privacy & safety,2026-08-06,0.74,reddit
+620,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-11-20,0.83,youtube
+621,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-05,0.95,x
+622,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-10-03,0.86,x
+623,Gemini,Honestly Gemini is the most useful tool I pay for.,Positive,Usefulness,2026-10-29,0.91,youtube
+624,Claude,Claude is fine for basic daily stuff.,Neutral,Usefulness,2026-11-09,0.69,reddit
+625,Claude,Not sure how much context Claude keeps.,Neutral,Context & memory,2026-09-27,0.99,x
+626,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-08-03,0.68,reddit
+627,Gemini,Gemini privacy settings are confusing and hidden.,Negative,Privacy & safety,2026-10-17,0.89,x
+628,ChatGPT,I use ChatGPT to brainstorm titles.,Neutral,Creative writing,2026-09-21,0.74,x
+629,Claude,Every story from Claude ends the same way.,Negative,Creative writing,2026-10-12,0.99,reddit
+630,ChatGPT,Uneasy about how ChatGPT handles my data.,Negative,Privacy & safety,2026-10-26,0.82,x
+631,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-08-25,0.74,youtube
+632,Gemini,Gemini sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-09-19,0.82,youtube
+633,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-09-20,0.8,youtube
+634,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-10-04,0.77,x
+635,Gemini,Gemini forgets what I said ten messages ago.,Negative,Context & memory,2026-11-19,0.88,x
+636,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-08-27,0.85,youtube
+637,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-09-03,0.99,x
+638,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-03,0.69,x
+639,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-08-02,0.88,youtube
+640,Gemini,"Gemini is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-11-19,0.99,reddit
+641,Gemini,Love how Gemini adapts to my writing style.,Positive,Creative writing,2026-08-20,0.79,youtube
+642,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-08-25,0.77,youtube
+643,Claude,"Claude speed depends on the time of day, nothing unusual.",Neutral,Performance & speed,2026-09-03,0.9,x
+644,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-07,0.9,youtube
+645,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-11-16,0.76,reddit
+646,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-10-08,0.73,x
+647,ChatGPT,ChatGPT forgets what I said ten messages ago.,Negative,Context & memory,2026-09-12,0.81,youtube
+648,Gemini,Gemini gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-25,0.95,x
+649,Claude,Thinking about switching plans on Claude.,Neutral,Pricing & access,2026-08-06,0.8,x
+650,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-11-11,0.75,youtube
+651,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-11-12,0.93,youtube
+652,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-13,0.71,youtube
+653,Claude,Claude forgets what I said ten messages ago.,Negative,Context & memory,2026-08-13,0.99,youtube
+654,Gemini,I tried Gemini for work and it wasn't worth the effort.,Negative,Usefulness,2026-08-18,0.7,x
+655,Claude,The free tier of Claude is generous.,Positive,Pricing & access,2026-08-13,0.92,youtube
+656,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-11-07,0.82,x
+657,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-11-22,0.82,youtube
+658,ChatGPT,Response time of ChatGPT is about what I expected.,Neutral,Performance & speed,2026-09-01,0.87,x
+659,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-23,0.73,reddit
+660,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-08-22,0.86,reddit
+661,Claude,Claude just wasn't useful for what I needed.,Negative,Usefulness,2026-08-28,0.8,reddit
+662,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-08-26,0.83,x
+663,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-09-19,0.88,reddit
+664,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-10-20,0.73,reddit
+665,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-10-07,0.85,reddit
+666,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-08-03,0.67,x
+667,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-11-04,0.86,reddit
+668,Gemini,"Read the data policy of Gemini, standard stuff.",Neutral,Privacy & safety,2026-11-18,0.78,x
+669,ChatGPT,Not sure how much context ChatGPT keeps.,Neutral,Context & memory,2026-08-21,0.81,reddit
+670,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-13,0.78,x
+671,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-11-18,0.89,x
+672,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-11-28,0.58,youtube
+673,ChatGPT,ChatGPT confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-09-19,0.76,youtube
+674,ChatGPT,ChatGPT confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-08-20,0.73,youtube
+675,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-08-07,0.75,x
+676,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-20,0.8,reddit
+677,Claude,The free tier of Claude is generous.,Positive,Pricing & access,2026-11-16,0.86,x
+678,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-09-02,0.83,reddit
+679,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-10-18,0.99,youtube
+680,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-11-09,0.81,reddit
+681,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-10-25,0.7,reddit
+682,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-08-20,0.76,reddit
+683,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-10-22,0.78,x
+684,ChatGPT,I use ChatGPT to brainstorm titles.,Neutral,Creative writing,2026-09-24,0.97,youtube
+685,ChatGPT,ChatGPT costs about the same as the other assistants.,Neutral,Pricing & access,2026-08-03,0.7,x
+686,Claude,Claude forgets what I said ten messages ago.,Negative,Context & memory,2026-10-28,0.76,x
+687,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-11-28,0.7,youtube
+688,Gemini,Gemini memory works fine for short chats.,Neutral,Context & memory,2026-09-03,0.56,x
+689,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-08-29,0.99,reddit
+690,Gemini,"Using Gemini for boilerplate code, it's okay.",Neutral,Coding help,2026-10-07,0.68,x
+691,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-11-13,0.86,x
+692,Gemini,Wondering what Gemini does with my chats.,Neutral,Privacy & safety,2026-08-19,0.71,x
+693,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-08-28,0.82,youtube
+694,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-08-30,0.71,x
+695,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-11-17,0.63,reddit
+696,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-11-01,0.98,youtube
+697,Gemini,Paywalled features on Gemini are annoying.,Negative,Pricing & access,2026-09-25,0.99,youtube
+698,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-24,0.7,youtube
+699,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-10-26,0.89,x
+700,Gemini,You still need to double-check what Gemini says.,Neutral,Accuracy & hallucinations,2026-08-31,0.93,reddit
+701,Claude,Claude just wasn't useful for what I needed.,Negative,Usefulness,2026-09-07,0.8,youtube
+702,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-11-20,0.88,reddit
+703,Claude,I tried Claude for work and it wasn't worth the effort.,Negative,Usefulness,2026-10-08,0.77,reddit
+704,Gemini,"Gemini is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-10-02,0.82,youtube
+705,ChatGPT,"ChatGPT is right most of the time, as with any model.",Neutral,Accuracy & hallucinations,2026-08-17,0.88,x
+706,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-04,0.77,x
+707,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-03,0.83,x
+708,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-11-04,0.79,reddit
+709,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-08-14,0.82,x
+710,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-11-08,0.89,reddit
+711,Claude,Claude memory works fine for short chats.,Neutral,Context & memory,2026-10-15,0.78,youtube
+712,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-08-12,0.77,youtube
+713,ChatGPT,"Rarely get blocked by ChatGPT, it's flexible.",Positive,Limitations & restrictions,2026-08-05,0.98,x
+714,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-10-22,0.87,youtube
+715,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-11-20,0.84,reddit
+716,ChatGPT,ChatGPT writing sounds generic and repetitive.,Negative,Creative writing,2026-09-25,0.8,reddit
+717,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-08-11,0.82,x
+718,Claude,Claude memory works fine for short chats.,Neutral,Context & memory,2026-08-04,0.75,x
+719,Claude,Claude saves me hours every week at work.,Positive,Usefulness,2026-08-29,0.78,x
+720,Gemini,Gemini kept generating code that doesn't compile.,Negative,Coding help,2026-10-31,0.98,youtube
+721,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-14,0.71,x
+722,Gemini,Gemini loses the thread in long conversations.,Negative,Context & memory,2026-09-12,0.78,reddit
+723,Gemini,Love how Gemini adapts to my writing style.,Positive,Creative writing,2026-09-03,0.9,youtube
+724,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-11-03,0.75,youtube
+725,ChatGPT,ChatGPT confidently made up a source that doesn't exist.,Negative,Accuracy & hallucinations,2026-09-26,0.99,reddit
+726,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-11-25,0.82,youtube
+727,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-08-10,0.87,reddit
+728,ChatGPT,ChatGPT has been painfully slow all week.,Negative,Performance & speed,2026-09-24,0.65,x
+729,ChatGPT,ChatGPT loses the thread in long conversations.,Negative,Context & memory,2026-09-09,0.99,youtube
+730,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-08-15,0.64,youtube
+731,ChatGPT,ChatGPT remembers details across a very long conversation.,Positive,Context & memory,2026-11-20,0.9,reddit
+732,Gemini,You still need to double-check what Gemini says.,Neutral,Accuracy & hallucinations,2026-09-07,0.82,youtube
+733,Claude,Claude has message limits on the free plan.,Neutral,Limitations & restrictions,2026-11-28,0.96,x
+734,Gemini,The huge context window of Gemini is a game changer.,Positive,Context & memory,2026-11-07,0.79,x
+735,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-08-29,0.78,x
+736,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-09-09,0.78,x
+737,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-08-04,0.94,reddit
+738,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-09-11,0.71,youtube
+739,ChatGPT,"Using ChatGPT for boilerplate code, it's okay.",Neutral,Coding help,2026-10-29,0.78,reddit
+740,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-10-16,0.99,x
+741,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-11-19,0.72,youtube
+742,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-13,0.7,x
+743,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-11-02,0.82,youtube
+744,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-08-23,0.83,youtube
+745,ChatGPT,You still need to double-check what ChatGPT says.,Neutral,Accuracy & hallucinations,2026-11-24,0.67,x
+746,Claude,Response time of Claude is about what I expected.,Neutral,Performance & speed,2026-09-23,0.87,x
+747,Claude,Claude costs about the same as the other assistants.,Neutral,Pricing & access,2026-09-25,0.84,x
+748,Claude,The free tier of Claude is generous.,Positive,Pricing & access,2026-09-12,0.83,youtube
+749,ChatGPT,I tried ChatGPT for work and it wasn't worth the effort.,Negative,Usefulness,2026-09-17,0.79,reddit
+750,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-08-21,0.85,youtube
+751,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-08-04,0.88,x
+752,Gemini,Gemini has been painfully slow all week.,Negative,Performance & speed,2026-09-15,0.8,reddit
+753,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-02,0.93,x
+754,Gemini,Gemini gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-11-11,0.91,reddit
+755,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-09-01,0.78,youtube
+756,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-08-01,0.85,youtube
+757,ChatGPT,Hit the usage cap on ChatGPT again in the middle of work.,Negative,Limitations & restrictions,2026-08-27,0.91,reddit
+758,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-11-02,0.99,x
+759,Claude,Claude saves me hours every week at work.,Positive,Usefulness,2026-09-08,0.79,youtube
+760,ChatGPT,Too many hallucinations from ChatGPT to trust it.,Negative,Accuracy & hallucinations,2026-09-15,0.8,reddit
+761,Gemini,Love how Gemini adapts to my writing style.,Positive,Creative writing,2026-11-01,0.81,x
+762,Claude,Claude writing sounds generic and repetitive.,Negative,Creative writing,2026-11-17,0.84,reddit
+763,ChatGPT,Wondering what ChatGPT does with my chats.,Neutral,Privacy & safety,2026-08-31,0.82,reddit
+764,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-09-04,0.68,x
+765,Gemini,Honestly Gemini is the most useful tool I pay for.,Positive,Usefulness,2026-09-17,0.89,youtube
+766,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-09-13,0.72,reddit
+767,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-11-23,0.64,youtube
+768,Claude,Claude is fine for basic daily stuff.,Neutral,Usefulness,2026-10-24,0.8,reddit
+769,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-08-27,0.99,x
+770,Claude,The free tier of Claude is generous.,Positive,Pricing & access,2026-08-27,0.72,reddit
+771,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-11-06,0.78,reddit
+772,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-11-08,0.83,reddit
+773,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-22,0.9,youtube
+774,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-11-06,0.9,reddit
+775,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-11-24,0.69,reddit
+776,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-10-11,0.84,x
+777,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-08-03,0.92,reddit
+778,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-10-10,0.84,youtube
+779,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-08-02,0.89,youtube
+780,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-11-22,0.84,x
+781,ChatGPT,ChatGPT has been painfully slow all week.,Negative,Performance & speed,2026-11-24,0.9,youtube
+782,Gemini,Gemini writes stories with a real voice.,Positive,Creative writing,2026-11-17,0.58,reddit
+783,Gemini,Gemini subscription is too expensive for what you get.,Negative,Pricing & access,2026-08-23,0.82,reddit
+784,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-16,0.93,reddit
+785,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-20,0.79,youtube
+786,Gemini,Gemini found the bug in my Python script in one go.,Positive,Coding help,2026-11-03,0.87,youtube
+787,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-09-22,0.83,youtube
+788,Claude,"Using Claude for boilerplate code, it's okay.",Neutral,Coding help,2026-10-22,0.81,reddit
+789,Claude,Fact-checked Claude and it was right every time.,Positive,Accuracy & hallucinations,2026-11-04,0.83,reddit
+790,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-07,0.85,x
+791,Gemini,The free tier of Gemini is generous.,Positive,Pricing & access,2026-10-23,0.82,reddit
+792,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-10-13,0.81,x
+793,ChatGPT,ChatGPT writing sounds generic and repetitive.,Negative,Creative writing,2026-10-30,0.72,reddit
+794,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-09-21,0.65,reddit
+795,Claude,Love how Claude adapts to my writing style.,Positive,Creative writing,2026-11-12,0.85,youtube
+796,Gemini,Hit the usage cap on Gemini again in the middle of work.,Negative,Limitations & restrictions,2026-08-02,0.76,youtube
+797,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-09-16,0.88,youtube
+798,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-11-09,0.74,reddit
+799,Claude,"Claude answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-10-07,0.81,youtube
+800,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-11-20,0.7,youtube
+801,Gemini,Gemini subscription is too expensive for what you get.,Negative,Pricing & access,2026-10-08,0.84,x
+802,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-09-18,0.96,x
+803,Gemini,Gemini Pro is worth every dollar.,Positive,Pricing & access,2026-09-24,0.9,reddit
+804,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-08-22,0.78,x
+805,ChatGPT,Hit the usage cap on ChatGPT again in the middle of work.,Negative,Limitations & restrictions,2026-08-06,0.87,reddit
+806,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-09-15,0.81,reddit
+807,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-09-23,0.81,reddit
+808,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-08-29,0.94,reddit
+809,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-08-05,0.69,x
+810,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-09-14,0.85,x
+811,Gemini,Response time of Gemini is about what I expected.,Neutral,Performance & speed,2026-10-21,0.97,reddit
+812,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-20,0.69,x
+813,ChatGPT,ChatGPT is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-10-28,0.96,youtube
+814,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-10-17,0.84,reddit
+815,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-23,0.78,reddit
+816,Gemini,Gemini is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-09,0.86,youtube
+817,Claude,Claude just wasn't useful for what I needed.,Negative,Usefulness,2026-08-27,0.96,reddit
+818,Gemini,"Gemini is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-09-06,0.86,youtube
+819,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-10-12,0.63,youtube
+820,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-12,0.95,youtube
+821,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-10-13,0.89,youtube
+822,Gemini,Gemini remembers details across a very long conversation.,Positive,Context & memory,2026-10-24,0.87,youtube
+823,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-08-03,0.75,x
+824,ChatGPT,ChatGPT found the bug in my Python script in one go.,Positive,Coding help,2026-08-16,0.76,x
+825,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-10-24,0.89,x
+826,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-08-31,0.88,youtube
+827,Gemini,Gemini found the bug in my Python script in one go.,Positive,Coding help,2026-09-24,0.87,x
+828,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-11-10,0.94,reddit
+829,ChatGPT,ChatGPT subscription is too expensive for what you get.,Negative,Pricing & access,2026-10-15,0.86,youtube
+830,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-08-06,0.72,x
+831,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-10-29,0.73,youtube
+832,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-08-29,0.91,x
+833,Gemini,Every story from Gemini ends the same way.,Negative,Creative writing,2026-10-12,0.72,youtube
+834,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-09-22,0.99,reddit
+835,ChatGPT,Too many hallucinations from ChatGPT to trust it.,Negative,Accuracy & hallucinations,2026-10-30,0.73,x
+836,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-09-14,0.71,youtube
+837,ChatGPT,Love how ChatGPT adapts to my writing style.,Positive,Creative writing,2026-09-04,0.91,youtube
+838,ChatGPT,ChatGPT Pro is worth every dollar.,Positive,Pricing & access,2026-09-13,0.68,reddit
+839,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-08-15,0.81,youtube
+840,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-30,0.79,reddit
+841,Claude,Honestly Claude is the most useful tool I pay for.,Positive,Usefulness,2026-08-05,0.94,reddit
+842,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-11-17,0.83,x
+843,Gemini,I use Gemini to brainstorm titles.,Neutral,Creative writing,2026-08-20,0.8,youtube
+844,Claude,"Best coding partner I've had, Claude writes clean code.",Positive,Coding help,2026-08-08,0.78,x
+845,Claude,Claude memory works fine for short chats.,Neutral,Context & memory,2026-09-25,0.99,reddit
+846,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-14,0.76,youtube
+847,Claude,Love how Claude adapts to my writing style.,Positive,Creative writing,2026-10-23,0.65,youtube
+848,Gemini,Love how Gemini adapts to my writing style.,Positive,Creative writing,2026-10-06,0.85,x
+849,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-10-01,0.88,x
+850,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-11-06,0.82,reddit
+851,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-08-21,0.97,x
+852,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-11-06,0.81,reddit
+853,ChatGPT,Response time of ChatGPT is about what I expected.,Neutral,Performance & speed,2026-08-21,0.94,reddit
+854,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-11-23,0.57,x
+855,Claude,Claude has message limits on the free plan.,Neutral,Limitations & restrictions,2026-10-06,0.82,x
+856,ChatGPT,Thinking about switching plans on ChatGPT.,Neutral,Pricing & access,2026-08-08,0.78,youtube
+857,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-08-17,0.83,youtube
+858,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-27,0.69,reddit
+859,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-10-16,0.7,youtube
+860,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-02,0.82,reddit
+861,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-10-17,0.6,reddit
+862,Claude,Response time of Claude is about what I expected.,Neutral,Performance & speed,2026-10-26,0.72,x
+863,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-09-30,0.89,youtube
+864,ChatGPT,ChatGPT writing sounds generic and repetitive.,Negative,Creative writing,2026-08-21,0.8,youtube
+865,Claude,Claude has message limits on the free plan.,Neutral,Limitations & restrictions,2026-11-28,0.6,reddit
+866,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-09-04,0.66,reddit
+867,ChatGPT,ChatGPT writes stories with a real voice.,Positive,Creative writing,2026-08-12,0.83,youtube
+868,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-14,0.99,reddit
+869,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-09-18,0.66,youtube
+870,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-24,0.94,youtube
+871,Claude,Really impressed by how fast Claude is lately.,Positive,Performance & speed,2026-08-25,0.74,reddit
+872,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-08-23,0.63,reddit
+873,ChatGPT,Thinking about switching plans on ChatGPT.,Neutral,Pricing & access,2026-11-02,0.98,youtube
+874,Gemini,Gemini forgets what I said ten messages ago.,Negative,Context & memory,2026-09-20,0.89,youtube
+875,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-11-04,0.65,x
+876,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-08-17,0.81,x
+877,Claude,Claude writes stories with a real voice.,Positive,Creative writing,2026-09-23,0.72,x
+878,ChatGPT,Really impressed by how fast ChatGPT is lately.,Positive,Performance & speed,2026-10-26,0.69,x
+879,Claude,I use Claude for emails and the occasional summary.,Neutral,Usefulness,2026-09-27,0.9,youtube
+880,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-10-29,0.83,youtube
+881,Claude,The free tier of Claude is generous.,Positive,Pricing & access,2026-11-06,0.84,reddit
+882,Claude,Claude refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-08-14,0.82,x
+883,ChatGPT,ChatGPT is fine for basic daily stuff.,Neutral,Usefulness,2026-10-06,0.78,x
+884,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-11-20,0.89,reddit
+885,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-08-25,0.97,x
+886,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-30,0.67,x
+887,Gemini,Wondering what Gemini does with my chats.,Neutral,Privacy & safety,2026-08-08,0.93,x
+888,Claude,Claude has message limits on the free plan.,Neutral,Limitations & restrictions,2026-08-01,0.84,reddit
+889,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-08-22,0.99,reddit
+890,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-11-01,0.82,x
+891,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-09-26,0.88,reddit
+892,ChatGPT,"Read the data policy of ChatGPT, standard stuff.",Neutral,Privacy & safety,2026-11-18,0.77,x
+893,ChatGPT,"Rarely get blocked by ChatGPT, it's flexible.",Positive,Limitations & restrictions,2026-11-10,0.88,youtube
+894,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-10-08,0.82,x
+895,Claude,Claude Pro is worth every dollar.,Positive,Pricing & access,2026-08-09,0.83,youtube
+896,ChatGPT,Uneasy about how ChatGPT handles my data.,Negative,Privacy & safety,2026-10-23,0.78,x
+897,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-10-22,0.78,youtube
+898,Gemini,"Rarely get blocked by Gemini, it's flexible.",Positive,Limitations & restrictions,2026-09-09,0.82,reddit
+899,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-11-12,0.72,youtube
+900,Gemini,I tried Gemini for work and it wasn't worth the effort.,Negative,Usefulness,2026-10-11,0.9,x
+901,Claude,Claude found the bug in my Python script in one go.,Positive,Coding help,2026-09-10,0.77,youtube
+902,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-09-22,0.94,x
+903,ChatGPT,ChatGPT handles long files without hitting limits.,Positive,Limitations & restrictions,2026-09-25,0.83,x
+904,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-22,0.63,reddit
+905,ChatGPT,ChatGPT has been painfully slow all week.,Negative,Performance & speed,2026-08-07,0.87,x
+906,ChatGPT,"ChatGPT answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-26,0.8,reddit
+907,Gemini,Gemini privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-20,0.86,x
+908,ChatGPT,Wondering what ChatGPT does with my chats.,Neutral,Privacy & safety,2026-11-18,0.54,youtube
+909,Claude,Claude saves me hours every week at work.,Positive,Usefulness,2026-10-26,0.72,youtube
+910,Gemini,The free tier of Gemini is generous.,Positive,Pricing & access,2026-11-17,0.8,reddit
+911,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-11-14,0.85,reddit
+912,Claude,Every story from Claude ends the same way.,Negative,Creative writing,2026-10-30,0.73,x
+913,ChatGPT,The free tier of ChatGPT is generous.,Positive,Pricing & access,2026-10-15,0.98,reddit
+914,Gemini,"Gemini answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-09,0.81,x
+915,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-10-26,0.96,x
+916,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-08-30,0.77,youtube
+917,Claude,Every story from Claude ends the same way.,Negative,Creative writing,2026-11-05,0.84,reddit
+918,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-11-08,0.82,youtube
+919,Claude,"Claude answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-09-16,0.99,youtube
+920,Gemini,"Best coding partner I've had, Gemini writes clean code.",Positive,Coding help,2026-11-05,0.83,youtube
+921,Claude,Claude is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-09-28,0.91,youtube
+922,Gemini,Too many hallucinations from Gemini to trust it.,Negative,Accuracy & hallucinations,2026-09-08,0.69,reddit
+923,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-11-09,0.59,x
+924,ChatGPT,Fact-checked ChatGPT and it was right every time.,Positive,Accuracy & hallucinations,2026-09-25,0.99,youtube
+925,Gemini,Gemini sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-10-26,0.85,reddit
+926,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-08-11,0.88,reddit
+927,Gemini,Gemini handles long files without hitting limits.,Positive,Limitations & restrictions,2026-10-02,0.79,reddit
+928,Gemini,Uneasy about how Gemini handles my data.,Negative,Privacy & safety,2026-10-01,0.83,reddit
+929,Gemini,Thinking about switching plans on Gemini.,Neutral,Pricing & access,2026-11-23,0.78,youtube
+930,Gemini,"Constant lag with Gemini, it times out on bigger tasks.",Negative,Performance & speed,2026-11-04,0.74,youtube
+931,Claude,I use Claude to brainstorm titles.,Neutral,Creative writing,2026-09-28,0.92,reddit
+932,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-10-18,0.79,reddit
+933,ChatGPT,ChatGPT subscription is too expensive for what you get.,Negative,Pricing & access,2026-10-08,0.72,x
+934,ChatGPT,"Read the data policy of ChatGPT, standard stuff.",Neutral,Privacy & safety,2026-08-05,0.87,x
+935,Claude,Claude forgets what I said ten messages ago.,Negative,Context & memory,2026-09-05,0.77,reddit
+936,Gemini,I trust Gemini more with sensitive data than the others.,Positive,Privacy & safety,2026-11-23,0.88,reddit
+937,ChatGPT,ChatGPT refuses harmless requests all the time.,Negative,Limitations & restrictions,2026-08-26,0.94,x
+938,Gemini,Gemini has message limits on the free plan.,Neutral,Limitations & restrictions,2026-08-13,0.93,x
+939,Claude,Claude sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-10-15,0.65,youtube
+940,ChatGPT,I use ChatGPT for emails and the occasional summary.,Neutral,Usefulness,2026-09-13,0.89,x
+941,ChatGPT,"Best coding partner I've had, ChatGPT writes clean code.",Positive,Coding help,2026-08-10,0.93,youtube
+942,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-08-09,0.74,reddit
+943,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-08-01,0.69,x
+944,ChatGPT,"ChatGPT is okay for first drafts, I edit a lot.",Neutral,Creative writing,2026-08-15,0.98,reddit
+945,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-09-26,0.94,reddit
+946,Gemini,Gemini is fine for basic daily stuff.,Neutral,Usefulness,2026-09-21,0.83,reddit
+947,Gemini,The huge context window of Gemini is a game changer.,Positive,Context & memory,2026-08-12,0.88,youtube
+948,Claude,"Rarely get blocked by Claude, it's flexible.",Positive,Limitations & restrictions,2026-11-14,0.63,youtube
+949,ChatGPT,ChatGPT remembers details across a very long conversation.,Positive,Context & memory,2026-11-18,0.94,youtube
+950,Gemini,Gemini just wasn't useful for what I needed.,Negative,Usefulness,2026-10-08,0.84,x
+951,Gemini,Fact-checked Gemini and it was right every time.,Positive,Accuracy & hallucinations,2026-08-30,0.84,x
+952,ChatGPT,ChatGPT sometimes declines borderline requests.,Neutral,Limitations & restrictions,2026-08-17,0.7,youtube
+953,Claude,The huge context window of Claude is a game changer.,Positive,Context & memory,2026-11-18,0.74,reddit
+954,Gemini,I use Gemini for emails and the occasional summary.,Neutral,Usefulness,2026-10-29,0.61,reddit
+955,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-11-20,0.75,youtube
+956,ChatGPT,Every story from ChatGPT ends the same way.,Negative,Creative writing,2026-11-07,0.95,youtube
+957,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-11-24,0.99,x
+958,Gemini,Honestly Gemini is the most useful tool I pay for.,Positive,Usefulness,2026-08-13,0.62,youtube
+959,Claude,"Claude answers almost instantly, even on long prompts.",Positive,Performance & speed,2026-11-11,0.72,reddit
+960,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-10-08,0.6,youtube
+961,ChatGPT,ChatGPT just wasn't useful for what I needed.,Negative,Usefulness,2026-08-12,0.78,reddit
+962,ChatGPT,ChatGPT privacy controls are clear and easy.,Positive,Privacy & safety,2026-08-13,0.64,youtube
+963,ChatGPT,Honestly ChatGPT is the most useful tool I pay for.,Positive,Usefulness,2026-10-23,0.86,x
+964,ChatGPT,ChatGPT gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-09-26,0.88,reddit
+965,ChatGPT,ChatGPT saves me hours every week at work.,Positive,Usefulness,2026-11-27,0.93,reddit
+966,Gemini,Gemini Pro is worth every dollar.,Positive,Pricing & access,2026-08-01,0.94,x
+967,Claude,Fact-checked Claude and it was right every time.,Positive,Accuracy & hallucinations,2026-11-14,0.93,reddit
+968,Gemini,Gemini is surprisingly accurate and cites real sources.,Positive,Accuracy & hallucinations,2026-08-30,0.72,x
+969,ChatGPT,ChatGPT kept generating code that doesn't compile.,Negative,Coding help,2026-10-15,0.74,youtube
+970,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-10-20,0.72,youtube
+971,Claude,Claude memory works fine for short chats.,Neutral,Context & memory,2026-11-14,0.84,youtube
+972,Claude,Claude handles long files without hitting limits.,Positive,Limitations & restrictions,2026-08-10,0.95,youtube
+973,Gemini,I tried Gemini for work and it wasn't worth the effort.,Negative,Usefulness,2026-11-14,0.74,reddit
+974,Gemini,Really impressed by how fast Gemini is lately.,Positive,Performance & speed,2026-08-02,0.87,reddit
+975,Claude,Claude gave me a working snippet but I had to tweak it.,Neutral,Coding help,2026-08-18,0.96,youtube
+976,Claude,I trust Claude more with sensitive data than the others.,Positive,Privacy & safety,2026-09-30,0.88,youtube
+977,ChatGPT,Paywalled features on ChatGPT are annoying.,Negative,Pricing & access,2026-10-03,0.83,reddit
+978,Claude,Claude remembers details across a very long conversation.,Positive,Context & memory,2026-09-08,0.92,x
+979,ChatGPT,I trust ChatGPT more with sensitive data than the others.,Positive,Privacy & safety,2026-09-22,0.87,x
+980,ChatGPT,Debugging with ChatGPT went in circles for an hour.,Negative,Coding help,2026-10-16,0.8,reddit
